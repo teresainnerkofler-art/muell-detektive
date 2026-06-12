@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Müll-Detektive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <header class="hero">
+      <div>
+        <h1>♻️ Müll-Detektive</h1>
+        <p>Ziehe den Abfall in die richtige Mülltonne.</p>
+      </div>
+      <div class="score-card">
+        <span>Richtig</span>
+        <strong id="score">0</strong>
+      </div>
+    </header>
+
+    <section class="task-card">
+      <h2>🔎 Abfall-Kärtchen</h2>
+      <div id="items" class="items"></div>
+    </section>
+
+    <section class="bins" aria-label="Mülltonnen">
+      <div class="bin-zone" data-bin="papier">
+        <div class="clip-bin blue"><div class="lid"></div><div class="body"><span>📄</span></div></div>
+        <b>Papier</b>
+      </div>
+      <div class="bin-zone" data-bin="plastik">
+        <div class="clip-bin yellow"><div class="lid"></div><div class="body"><span>🥤</span></div></div>
+        <b>Plastik / Gelber Sack</b>
+      </div>
+      <div class="bin-zone" data-bin="bio">
+        <div class="clip-bin green"><div class="lid"></div><div class="body"><span>🍎</span></div></div>
+        <b>Biomüll</b>
+      </div>
+      <div class="bin-zone" data-bin="glas">
+        <div class="clip-bin teal"><div class="lid"></div><div class="body"><span>🍾</span></div></div>
+        <b>Glasmüll</b>
+      </div>
+      <div class="bin-zone" data-bin="rest">
+        <div class="clip-bin gray"><div class="lid"></div><div class="body"><span>🗑️</span></div></div>
+        <b>Restmüll</b>
+      </div>
+    </section>
+
+    <section id="feedback" class="feedback">
+      <strong>Los geht's!</strong>
+      <p>Ziehe ein Kärtchen auf eine Mülltonne.</p>
+    </section>
+
+    <button id="reset">Neu starten</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
